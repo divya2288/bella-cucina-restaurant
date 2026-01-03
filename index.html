@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Cucina - Premium Italian Dining Experience 2026</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* Minimal custom CSS for smooth scroll and special effects */
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-size: 1.1rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 0;
+        }
+        
+        .hero-section .container-fluid {
+            max-width: 95%;
+            margin: 0 auto;
+        }
+        
+        .hero-section h1 {
+            line-height: 1.2;
+        }
+        
+        .navbar {
+            font-size: 1.1rem;
+        }
+        
+        .navbar-brand {
+            font-size: 1.5rem;
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2) !important;
+        }
+        
+        .progress-bar {
+            transition: width 0.5s ease;
+        }
+        
+        .rating-stars {
+            color: #ffc107;
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            html {
+                font-size: 14px;
+            }
+            
+            .hero-section h1 {
+                font-size: 2.5rem !important;
+            }
+            
+            .hero-section .lead {
+                font-size: 1.1rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Advanced Navbar with Search -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" data-aos="fade-right">
+                <i class="bi bi-fire"></i> Bella Cucina
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home"><i class="bi bi-house-door"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu"><i class="bi bi-book"></i> Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials"><i class="bi bi-chat-quote"></i> Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery"><i class="bi bi-images"></i> Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact"><i class="bi bi-telephone"></i> Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <button class="btn btn-primary" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                        <i class="bi bi-cart3"></i> Cart <span class="badge bg-danger" id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animation -->
+    <section id="home" class="hero-section text-white">
+        <div class="container-fluid px-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 pe-lg-5" data-aos="fade-right">
+                    <h1 class="display-2 fw-bold mb-4" style="font-size: 4.5rem;">Taste the Magic of Italy in Every Bite</h1>
+                    <p class="lead mb-4" style="font-size: 1.6rem;">Where centuries-old traditions meet modern culinary artistry. Experience authentic Italian flavors that transport you straight to the heart of Rome!</p>
+                    <div class="d-flex gap-3 mb-4 flex-wrap">
+                        <button class="btn btn-light btn-lg shadow" data-bs-toggle="modal" data-bs-target="#menuModal" style="font-size: 1.2rem; padding: 15px 35px;">
+                            <i class="bi bi-book"></i> Explore Menu
+                        </button>
+                        <button class="btn btn-outline-light btn-lg shadow" data-bs-toggle="modal" data-bs-target="#reservationModal" style="font-size: 1.2rem; padding: 15px 35px;">
+                            <i class="bi bi-calendar-check"></i> Reserve Now
+                        </button>
+                    </div>
+                    <div class="d-flex gap-5 mt-4">
+                        <div>
+                            <h3 class="fw-bold" style="font-size: 2.8rem;">500+</h3>
+                            <small style="font-size: 1.1rem;">Happy Customers</small>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold" style="font-size: 2.8rem;">4.9★</h3>
+                            <small style="font-size: 1.1rem;">Rating</small>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold" style="font-size: 2.8rem;">25+</h3>
+                            <small style="font-size: 1.1rem;">Signature Dishes</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&h=600&fit=crop" 
+                         class="img-fluid rounded-4 shadow-lg floating" alt="Restaurant" style="width: 100%; max-width: 700px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Alert -->
+    <div class="container mt-4">
+        <div class="alert alert-success alert-dismissible fade show" role="alert" data-aos="zoom-in">
+            <i class="bi bi-gift-fill"></i> <strong>🎉 Special January Offer 2026!</strong> Celebrate with 30% OFF on ALL dishes throughout January! Use code: <strong>NEWYEAR2026</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+
+    <!-- Interactive Menu with Filters -->
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold">Our Signature Menu</h2>
+                <p class="text-muted">Crafted with love, served with passion</p>
+            </div>
+
+            <!-- Category Pills with Filter -->
+            <div class="d-flex justify-content-center gap-2 mb-5 flex-wrap" data-aos="fade-up">
+                <button class="btn btn-primary filter-btn" onclick="filterMenu('all')">All</button>
+                <button class="btn btn-outline-primary filter-btn" onclick="filterMenu('pizza')">🍕 Pizza</button>
+                <button class="btn btn-outline-primary filter-btn" onclick="filterMenu('pasta')">🍝 Pasta</button>
+                <button class="btn btn-outline-primary filter-btn" onclick="filterMenu('salad')">🥗 Salads</button>
+                <button class="btn btn-outline-primary filter-btn" onclick="filterMenu('dessert')">🍰 Desserts</button>
+            </div>
+
+            <!-- Menu Cards Grid -->
+            <div class="row g-4" id="menuGrid">
+                <!-- Pizza Card -->
+                <div class="col-md-6 col-lg-4 menu-item" data-category="pizza" data-aos="flip-left">
+                    <div class="card h-100 shadow-sm card-hover">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop" 
+                                 class="card-img-top" alt="Margherita Pizza">
+                            <span class="position-absolute top-0 end-0 m-2 badge bg-danger">Best Seller</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title mb-0">Margherita Pizza</h5>
+                                <span class="badge bg-primary fs-6">$14.99</span>
+                            </div>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <small class="text-muted">(4.5/5)</small>
+                            </div>
+                            <p class="card-text text-muted">Fresh mozzarella, tomato sauce, and basil on thin crispy crust.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary flex-grow-1" onclick="addToCart('Margherita Pizza', 14.99)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Add to Favorites">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta Card -->
+                <div class="col-md-6 col-lg-4 menu-item" data-category="pasta" data-aos="flip-left" data-aos-delay="100">
+                    <div class="card h-100 shadow-sm card-hover">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&h=300&fit=crop" 
+                                 class="card-img-top" alt="Pasta Carbonara">
+                            <span class="position-absolute top-0 end-0 m-2 badge bg-success">30% Off</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title mb-0">Pasta Carbonara</h5>
+                                <span class="badge bg-primary fs-6">$16.99</span>
+                            </div>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <small class="text-muted">(5.0/5)</small>
+                            </div>
+                            <p class="card-text text-muted">Creamy pasta with pancetta, eggs, and Parmesan cheese.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary flex-grow-1" onclick="addToCart('Pasta Carbonara', 16.99)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Add to Favorites">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salad Card -->
+                <div class="col-md-6 col-lg-4 menu-item" data-category="salad" data-aos="flip-left" data-aos-delay="200">
+                    <div class="card h-100 shadow-sm card-hover">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" 
+                                 class="card-img-top" alt="Caesar Salad">
+                            <span class="position-absolute top-0 end-0 m-2 badge bg-info">Fresh</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title mb-0">Caesar Salad</h5>
+                                <span class="badge bg-primary fs-6">$10.99</span>
+                            </div>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <small class="text-muted">(4.0/5)</small>
+                            </div>
+                            <p class="card-text text-muted">Crisp romaine with Caesar dressing and Parmesan.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary flex-grow-1" onclick="addToCart('Caesar Salad', 10.99)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Add to Favorites">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Risotto Card -->
+                <div class="col-md-6 col-lg-4 menu-item" data-category="pasta" data-aos="flip-left">
+                    <div class="card h-100 shadow-sm card-hover">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=300&fit=crop" 
+                             class="card-img-top" alt="Mushroom Risotto">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title mb-0">Mushroom Risotto</h5>
+                                <span class="badge bg-primary fs-6">$18.99</span>
+                            </div>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <small class="text-muted">(4.6/5)</small>
+                            </div>
+                            <p class="card-text text-muted">Creamy Arborio rice with mixed mushrooms.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary flex-grow-1" onclick="addToCart('Mushroom Risotto', 18.99)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Add to Favorites">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lasagna Card -->
+                <div class="col-md-6 col-lg-4 menu-item" data-category="pasta" data-aos="flip-left" data-aos-delay="100">
+                    <div class="card h-100 shadow-sm card-hover">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=300&fit=crop" 
+                                 class="card-img-top" alt="Lasagna">
+                            <span class="position-absolute top-0 end-0 m-2 badge bg-warning text-dark">Chef's Choice</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title mb-0">Classic Lasagna</h5>
+                                <span class="badge bg-primary fs-6">$17.99</span>
+                            </div>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <small class="text-muted">(4.9/5)</small>
+                            </div>
+                            <p class="card-text text-muted">Layers of pasta, Bolognese, and melted cheese.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary flex-grow-1" onclick="addToCart('Classic Lasagna', 17.99)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Add to Favorites">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tiramisu Card -->
+                <div class="col-md-6 col-lg-4 menu-item" data-category="dessert" data-aos="flip-left" data-aos-delay="200">
+                    <div class="card h-100 shadow-sm card-hover">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop" 
+                             class="card-img-top" alt="Tiramisu">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title mb-0">Tiramisu</h5>
+                                <span class="badge bg-primary fs-6">$8.99</span>
+                            </div>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <small class="text-muted">(5.0/5)</small>
+                            </div>
+                            <p class="card-text text-muted">Coffee-soaked ladyfingers with mascarpone cream.</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary flex-grow-1" onclick="addToCart('Tiramisu', 8.99)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="Add to Favorites">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Carousel -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold">What Our Customers Say</h2>
+                <p class="text-muted">Real reviews from real food lovers</p>
+            </div>
+            
+            <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="zoom-in">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="text-center p-5">
+                            <img src="https://i.pravatar.cc/100?img=1" class="rounded-circle mb-3" alt="Customer">
+                            <h5>Sarah Johnson</h5>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="lead text-muted">"Best Italian food I've had outside of Italy! The pasta carbonara is absolutely divine."</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center p-5">
+                            <img src="https://i.pravatar.cc/100?img=12" class="rounded-circle mb-3" alt="Customer">
+                            <h5>Michael Chen</h5>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <p class="lead text-muted">"Amazing atmosphere and incredible service. The tiramisu is to die for!"</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center p-5">
+                            <img src="https://i.pravatar.cc/100?img=5" class="rounded-circle mb-3" alt="Customer">
+                            <h5>Emily Rodriguez</h5>
+                            <div class="rating-stars mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="lead text-muted">"Perfect for date nights! Romantic ambiance and delicious authentic cuisine."</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold">Photo Gallery</h2>
+                <p class="text-muted">A glimpse into our culinary world</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop" 
+                         class="img-fluid rounded shadow" alt="Gallery" style="cursor: pointer;"
+                         data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop" 
+                         class="img-fluid rounded shadow" alt="Gallery" style="cursor: pointer;"
+                         data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=400&h=300&fit=crop" 
+                         class="img-fluid rounded shadow" alt="Gallery" style="cursor: pointer;"
+                         data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold">Frequently Asked Questions</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion" data-aos="fade-up">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <i class="bi bi-question-circle me-2"></i> Do you offer vegetarian options?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We have a wide range of vegetarian dishes including vegetarian pizzas, pasta, salads, and more. Just look for the green leaf icon on our menu.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <i class="bi bi-question-circle me-2"></i> Do you provide delivery service?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! We deliver within a 5-mile radius. Orders over $30 get free delivery. You can order through our website or call us directly.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <i class="bi bi-question-circle me-2"></i> Can I host private events?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We have a private dining area that can accommodate up to 40 guests. Contact us to discuss your event requirements and menu customization.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Progress Bars -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold">Get In Touch</h2>
+                <p class="text-muted">We'd love to hear from you!</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="card shadow border-0 h-100">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Contact Information</h4>
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-geo-alt-fill text-primary fs-3 me-3"></i>
+                                    <div>
+                                        <strong>Address</strong><br>
+                                        123 Main Street, Downtown, NY 10001
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-telephone-fill text-primary fs-3 me-3"></i>
+                                    <div>
+                                        <strong>Phone</strong><br>
+                                        (555) 123-4567
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-envelope-fill text-primary fs-3 me-3"></i>
+                                    <div>
+                                        <strong>Email</strong><br>
+                                        info@bellacucina.com
+                                    </div>
+                                </div>
+                            </div>
+                            <h5 class="mb-3">Opening Hours</h5>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span>Monday - Friday</span>
+                                    <span class="text-muted">11:00 AM - 10:00 PM</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-success" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span>Saturday - Sunday</span>
+                                    <span class="text-muted">10:00 AM - 11:00 PM</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-info" style="width: 100%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="card shadow border-0">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Send us a Message</h4>
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Subject</label>
+                                    <select class="form-select">
+                                        <option>General Inquiry</option>
+                                        <option>Reservation</option>
+                                        <option>Catering</option>
+                                        <option>Feedback</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100 btn-lg">
+                                    <i class="bi bi-send-fill"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container" data-aos="zoom-in">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-3 mb-lg-0">
+                    <h3 class="fw-bold"><i class="bi bi-envelope-heart"></i> Subscribe to Our Newsletter</h3>
+                    <p>Get exclusive offers and updates delivered to your inbox!</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="input-group input-group-lg">
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                        <button class="btn btn-light" type="button" onclick="showToast()">
+                            <i class="bi bi-send"></i> Subscribe
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold"><i class="bi bi-fire"></i> Bella Cucina</h5>
+                    <p class="text-muted">Bringing authentic Italian flavors to your table since 1995.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted text-decoration-none">Home</a></li>
+                        <li><a href="#menu" class="text-muted text-decoration-none">Menu</a></li>
+                        <li><a href="#testimonials" class="text-muted text-decoration-none">Reviews</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Terms of Service</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-white my-4">
+            <div class="text-center">
+                <p class="mb-0 text-muted">&copy; 2026 Bella Cucina. Crafted with <i class="bi bi-heart-fill text-danger"></i> for food lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-search"></i> Search Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="text" class="form-control form-control-lg" placeholder="Search for dishes...">
+                    <div class="mt-3">
+                        <small class="text-muted">Popular searches: Pizza, Pasta, Tiramisu</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div class="modal fade" id="reservationModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title"><i class="bi bi-calendar-check"></i> Make a Reservation</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="reservationForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Time</label>
+                                <input type="time" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Number of Guests</label>
+                            <select class="form-select" required>
+                                <option value="">Select...</option>
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                                <option>5+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Special Requests</label>
+                            <textarea class="form-control" rows="2"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary" onclick="confirmReservation()">Confirm Reservation</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Modal -->
+    <div class="modal fade" id="menuModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-book"></i> Full Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="fw-bold">Appetizers</h6>
+                    <ul class="list-group mb-3">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Bruschetta</span>
+                            <span class="badge bg-primary">$7.99</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Caprese Salad</span>
+                            <span class="badge bg-primary">$9.99</span>
+                        </li>
+                    </ul>
+                    <h6 class="fw-bold">Main Courses</h6>
+                    <ul class="list-group mb-3">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Spaghetti Bolognese</span>
+                            <span class="badge bg-primary">$15.99</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Chicken Parmigiana</span>
+                            <span class="badge bg-primary">$18.99</span>
+                        </li>
+                    </ul>
+                    <h6 class="fw-bold">Desserts</h6>
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Panna Cotta</span>
+                            <span class="badge bg-primary">$7.99</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Cannoli</span>
+                            <span class="badge bg-primary">$6.99</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"></button>
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop" 
+                         class="img-fluid rounded" alt="Gallery Image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+        <div class="offcanvas-header bg-primary text-white">
+            <h5 class="offcanvas-title"><i class="bi bi-cart3"></i> Your Cart</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItems">
+                <div class="text-center text-muted py-5">
+                    <i class="bi bi-cart-x display-1"></i>
+                    <p class="mt-3">Your cart is empty</p>
+                </div>
+            </div>
+            <div class="mt-auto">
+                <hr>
+                <div class="d-flex justify-content-between mb-3">
+                    <strong>Total:</strong>
+                    <strong id="cartTotal">$0.00</strong>
+                </div>
+                <button class="btn btn-primary w-100 btn-lg" onclick="checkout()">
+                    <i class="bi bi-credit-card"></i> Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="successToast" class="toast" role="alert">
+            <div class="toast-header bg-success text-white">
+                <i class="bi bi-check-circle-fill me-2"></i>
+                <strong class="me-auto">Success!</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Item added to cart successfully!
+            </div>
+        </div>
+        
+        <div id="newsletterToast" class="toast" role="alert">
+            <div class="toast-header bg-primary text-white">
+                <i class="bi bi-envelope-check-fill me-2"></i>
+                <strong class="me-auto">Subscribed!</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Thank you for subscribing to our newsletter!
+            </div>
+        </div>
+        
+        <div id="reservationToast" class="toast" role="alert">
+            <div class="toast-header bg-success text-white">
+                <i class="bi bi-calendar-check-fill me-2"></i>
+                <strong class="me-auto">Reservation Confirmed!</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Your table has been reserved. Check your email for details!
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Initialize tooltips
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+
+        // Cart functionality
+        let cart = [];
+        let cartCount = 0;
+        let cartTotal = 0;
+
+        function addToCart(item, price) {
+            cart.push({ item, price });
+            cartCount++;
+            cartTotal += price;
+            
+            document.getElementById('cartCount').textContent = cartCount;
+            updateCartDisplay();
+            
+            // Show success toast
+            const toast = new bootstrap.Toast(document.getElementById('successToast'));
+            toast.show();
+        }
+
+        function updateCartDisplay() {
+            const cartItems = document.getElementById('cartItems');
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div class="text-center text-muted py-5">
+                        <i class="bi bi-cart-x display-1"></i>
+                        <p class="mt-3">Your cart is empty</p>
+                    </div>
+                `;
+            } else {
+                cartItems.innerHTML = cart.map((item, index) => `
+                    <div class="card mb-2">
+                        <div class="card-body py-2">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <strong>${item.item}</strong><br>
+                                    <small class="text-muted">$${item.price.toFixed(2)}</small>
+                                </div>
+                                <button class="btn btn-sm btn-outline-danger" onclick="removeFromCart(${index})">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            document.getElementById('cartTotal').textContent = `$${cartTotal.toFixed(2)}`;
+        }
+
+        function removeFromCart(index) {
+            cartTotal -= cart[index].price;
+            cart.splice(index, 1);
+            cartCount--;
+            document.getElementById('cartCount').textContent = cartCount;
+            updateCartDisplay();
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            alert(`Order total: $${cartTotal.toFixed(2)}\nThank you for your order!`);
+            cart = [];
+            cartCount = 0;
+            cartTotal = 0;
+            document.getElementById('cartCount').textContent = '0';
+            updateCartDisplay();
+        }
+
+        // Menu filter functionality
+        function filterMenu(category) {
+            const items = document.querySelectorAll('.menu-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            // Update button states
+            buttons.forEach(btn => {
+                btn.classList.remove('btn-primary');
+                btn.classList.add('btn-outline-primary');
+            });
+            event.target.classList.remove('btn-outline-primary');
+            event.target.classList.add('btn-primary');
+            
+            // Filter items
+            items.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Newsletter subscription
+        function showToast() {
+            const toast = new bootstrap.Toast(document.getElementById('newsletterToast'));
+            toast.show();
+        }
+
+        // Reservation confirmation
+        function confirmReservation() {
+            const modal = bootstrap.Modal.getInstance(document.getElementById('reservationModal'));
+            modal.hide();
+            
+            setTimeout(() => {
+                const toast = new bootstrap.Toast(document.getElementById('reservationToast'));
+                toast.show();
+            }, 500);
+        }
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
